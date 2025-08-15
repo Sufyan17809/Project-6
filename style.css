@@ -1,0 +1,690 @@
+.nav-item {
+  margin-left: 10px;
+  font-weight: 700;
+}
+.top-navbar {
+  padding-bottom: 15px;
+  border-bottom: 3px dotted lightgray;
+}
+.dropdown-menu {
+  padding-top: 0px;
+  padding-bottom: 0px;
+  overflow: hidden;
+  background-color: lightgray;
+}
+.dropdown-item:hover {
+  transform: translateX(8px);
+  transition: 0.5s;
+  background-color: lightgray;
+}
+.left-banner-image {
+  width: 100%;
+  height: 530px;
+  object-fit: cover;
+}
+.purchase-button {
+  padding: 8px 20px;
+  border: 1px solid white;
+  background-color: transparent;
+  color: white;
+}
+.left-banner-text {
+  top: 210px;
+  left: 80px;
+  color: white;
+}
+.left-banner-text h1 {
+  font-size: 56px;
+  font-weight: 700;
+}
+.purchase-button:hover {
+  background-color: white;
+  color: black;
+}
+.right-col img {
+}
+.right-col img {
+  height: 250px;
+  width: 100%;
+  object-fit: cover;
+}
+.img3-col,
+.img4-col {
+  margin-top: 30px;
+}
+.img1-text {
+  top: 60px;
+  color: white;
+  width: 260px;
+  height: 200px;
+  padding: 20px;
+  margin: 20px;
+}
+
+.overlay-1 {
+  top: 10px;
+  color: white;
+  background-color: black;
+  width: 260px;
+  height: 210px;
+  padding: 20px;
+  margin: 20px;
+  opacity: 0.9;
+  visibility: hidden;
+}
+.img1-overlay-text {
+  top: 10px;
+  color: white;
+  width: 260px;
+  height: 200px;
+  padding: 20px;
+  margin: 20px;
+  visibility: hidden;
+}
+.img1-text h5 {
+  font-size: 24px;
+  font-weight: 800;
+}
+.img1-overlay-text h5 {
+  font-size: 24px;
+  font-weight: 800;
+}
+.img1-col:hover {
+  & .overlay-1 {
+    visibility: visible;
+  }
+  & .img1-overlay-text {
+    visibility: visible;
+  }
+}
+.img2-text {
+  top: 60px;
+  color: white;
+  width: 260px;
+  height: 200px;
+  padding: 20px;
+  margin: 20px;
+}
+
+.overlay-2 {
+  top: 10px;
+  color: white;
+  background-color: black;
+  width: 260px;
+  height: 210px;
+  padding: 20px;
+  margin: 20px;
+  opacity: 0.9;
+  visibility: hidden;
+}
+.img2-overlay-text {
+  top: 10px;
+  color: white;
+  width: 260px;
+  height: 200px;
+  padding: 20px;
+  margin: 20px;
+  visibility: hidden;
+}
+.img2-text h5 {
+  font-size: 24px;
+  font-weight: 800;
+}
+.img2-overlay-text h5 {
+  font-size: 24px;
+  font-weight: 800;
+}
+.img2-col:hover {
+  & .overlay-2 {
+    visibility: visible;
+  }
+  & .img2-overlay-text {
+    visibility: visible;
+  }
+}
+.img3-text {
+  top: 60px;
+  color: white;
+  width: 260px;
+  height: 200px;
+  padding: 20px;
+  margin: 20px;
+}
+
+.overlay-3 {
+  top: 10px;
+  color: white;
+  background-color: black;
+  width: 260px;
+  height: 210px;
+  padding: 20px;
+  margin: 20px;
+  opacity: 0.9;
+  visibility: hidden;
+}
+.img3-overlay-text {
+  top: 10px;
+  color: white;
+  width: 260px;
+  height: 200px;
+  padding: 20px;
+  margin: 20px;
+  visibility: hidden;
+}
+.img3-text h5 {
+  font-size: 24px;
+  font-weight: 800;
+}
+.img3-overlay-text h5 {
+  font-size: 24px;
+  font-weight: 800;
+}
+.img3-col:hover {
+  & .overlay-3 {
+    visibility: visible;
+  }
+  & .img3-overlay-text {
+    visibility: visible;
+  }
+}
+.img4-text {
+  top: 60px;
+  color: white;
+  width: 260px;
+  height: 200px;
+  padding: 20px;
+  margin: 20px;
+}
+
+.overlay-4 {
+  top: 10px;
+  color: white;
+  background-color: black;
+  width: 260px;
+  height: 210px;
+  padding: 20px;
+  margin: 20px;
+  opacity: 0.9;
+  visibility: hidden;
+}
+.img4-overlay-text {
+  top: 10px;
+  color: white;
+  width: 260px;
+  height: 200px;
+  padding: 20px;
+  margin: 20px;
+  visibility: hidden;
+}
+.img4-text h5 {
+  font-size: 24px;
+  font-weight: 800;
+}
+.img4-overlay-text h5 {
+  font-size: 24px;
+  font-weight: 800;
+}
+.img4-col:hover {
+  & .overlay-4 {
+    visibility: visible;
+  }
+  & .img4-overlay-text {
+    visibility: visible;
+  }
+}
+.discover-button {
+  padding: 8px 15px;
+  background-color: transparent;
+  border: 1px solid white;
+  color: white;
+}
+.discover-button:hover {
+  background-color: white;
+  color: black;
+}
+.main-container {
+  border-bottom: 3px dotted lightgray;
+  padding-bottom: 40px;
+}
+.price {
+  color: grey;
+  font-size: 18px;
+  font-weight: 600;
+}
+.men-text h4 {
+  font-weight: 700;
+}
+.men-text {
+  background-color: white;
+}
+
+.men-col img {
+  width: 350px;
+}
+.men {
+  width: 350px;
+  background-color: white;
+  z-index: 10;
+  position: relative;
+}
+.small-card {
+  width: 350px;
+  bottom: 100px;
+}
+
+.eye,
+.star-1,
+.cart {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  text-align: center;
+  align-content: center;
+  transition: transform 0.35s;
+  transform: translate3d(0, 100px, 0);
+  /* visibility: hidden; */
+  /* z-index: -1; */
+}
+.quote-para {
+  font-weight: 500;
+}
+.explore-head {
+  font-weight: 700;
+}
+.discover-button-1 {
+  padding: 8px 15px;
+  background-color: transparent;
+  border: 1px solid black;
+  color: black;
+}
+.discover-button-1:hover {
+  background-color: black;
+  color: white;
+}
+.explore-right {
+  background-color: lightgray;
+  text-align: center;
+  align-content: center;
+  width: 250px;
+  height: 250px;
+}
+.explore-product img {
+  width: 250px;
+}
+.men-col:hover {
+  & .star-1 {
+    visibility: visible;
+    transform: translate3d(0, -40px, 0);
+    transition: transform 0.35s;
+    /* z-index: 1; */
+  }
+  & .eye {
+    visibility: visible;
+    transform: translate3d(0, -40px, 0);
+    transition: transform 0.35s;
+  }
+  & .cart {
+    visibility: visible;
+    transform: translate3d(0, -40px, 0);
+    transition: transform 0.35s;
+  }
+}
+.social-media img {
+  width: 160px;
+}
+.data input {
+  padding: 5px 25px;
+}
+.mail,
+.tele {
+  margin-left: 20px;
+}
+footer {
+  background-color: #2a2a2a;
+  height: 70vh;
+  color: white;
+}
+footer a {
+  color: white !important;
+}
+.foot-cont {
+  padding-top: 70px;
+  border-bottom: 1px solid grey;
+}
+/* About Us CSS */
+.about-heading {
+  background-image: url("images/about-us-page-heading.jpg");
+  height: 400px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 20px;
+}
+.about-head {
+  color: white;
+  padding-top: 150px;
+}
+.about-head h1 {
+  font-size: 48px;
+  font-weight: 800;
+}
+.about-us img {
+  width: 100%;
+}
+.icon {
+  width: 50px;
+  height: 50px;
+  background-color: rgb(42, 42, 42);
+  color: white;
+  border-radius: 50%;
+}
+.icon i {
+  margin-left: 18px;
+  margin-top: 15px;
+}
+.icon-1 {
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  color: rgb(42, 42, 42);
+  border-radius: 50%;
+}
+.icon-1 i {
+  margin-left: 18px;
+  margin-top: 15px;
+}
+.fa-facebook-f {
+  margin-left: 20px !important;
+}
+.icon:hover {
+  background-color: lightgray;
+  color: rgb(42, 42, 42);
+  transition: 0.5s;
+}
+.icon-1:hover {
+  background-color: rgb(42, 42, 42);
+  color: white;
+  transition: 0.5s;
+}
+.team-sec img {
+  width: 350px;
+  z-index: -1;
+  position: absolute;
+}
+.social-icons-1 {
+  position: absolute;
+  top: 140px;
+  left: 35px;
+}
+
+.overlay-icon {
+  background-color: black;
+  height: 325px;
+  opacity: 0.9;
+  visibility: hidden;
+}
+.team-sec:hover .overlay-icon {
+  visibility: visible;
+}
+/* Media Query */
+
+@media screen and (min-width: 320px) and (max-width: 768px) {
+  .overlay-1 {
+    left: 45px;
+  }
+  .img1-overlay-text {
+    left: 45px;
+  }
+  .img1-text {
+    left: 45px;
+  }
+  .overlay-2 {
+    left: 45px;
+  }
+  .img2-overlay-text {
+    left: 45px;
+  }
+  .img2-text {
+    left: 45px;
+  }
+  .overlay-3 {
+    left: 45px;
+  }
+  .img3-overlay-text {
+    left: 45px;
+  }
+  .img3-text {
+    left: 45px;
+  }
+  .overlay-4 {
+    left: 45px;
+  }
+  .img4-overlay-text {
+    left: 45px;
+  }
+  .img4-text {
+    left: 45px;
+  }
+  .slider img {
+    margin: auto;
+  }
+  .slick-prev {
+    position: relative;
+    top: 140px;
+    z-index: 999;
+    left: 32px;
+    display: none !important;
+  }
+
+  .slick-dots {
+    display: none !important;
+  }
+  .slick-next {
+    top: 140px;
+    right: 25px;
+    display: none !important;
+  }
+  .explore-right {
+    width: 100%;
+    height: 100%;
+  }
+  .explore-product img {
+    width: 100%;
+  }
+  .social-media img {
+    width: 220px;
+    margin-top: 20px;
+  }
+  footer {
+    height: auto;
+  }
+  .team-sec img {
+    width: 100%;
+  }
+}
+@media screen and (max-width: 425px) {
+  .left-banner-text {
+    left: 40px;
+  }
+  .left-banner-text h1 {
+    font-size: 36px;
+  }
+  .img1-col {
+    margin-bottom: 30px;
+  }
+  .overlay-1 {
+    left: 60px;
+  }
+  .img1-overlay-text {
+    left: 60px;
+  }
+  .img1-text {
+    left: 60px;
+  }
+  .overlay-2 {
+    left: 60px;
+  }
+  .img2-overlay-text {
+    left: 60px;
+  }
+  .img2-text {
+    left: 60px;
+  }
+  .overlay-3 {
+    left: 60px;
+  }
+  .img3-overlay-text {
+    left: 60px;
+  }
+  .img3-text {
+    left: 60px;
+  }
+  .overlay-4 {
+    left: 60px;
+  }
+  .img4-overlay-text {
+    left: 60px;
+  }
+  .img4-text {
+    left: 60px;
+  }
+  .men-col img {
+    width: 100%;
+  }
+  .men {
+    width: 100%;
+  }
+  .small-card {
+    width: 100%;
+  }
+  .men {
+    padding: 20px;
+  }
+  .explore-right {
+    height: 250px;
+  }
+  .social-media img {
+    width: 190px;
+  }
+  .data {
+    display: flex;
+    flex-direction: column;
+  }
+  input {
+    margin-left: 0px !important;
+    margin-top: 20px;
+  }
+  .tele {
+    margin-top: 30px;
+  }
+  .contact-right {
+    margin-top: 30px;
+  }
+  .overlay-icon {
+    height: 368px;
+  }
+  .social-icons-1 {
+    left: 60px;
+  }
+}
+@media screen and (max-width: 375px) {
+  .overlay-1 {
+    left: 30px;
+  }
+  .img1-overlay-text {
+    left: 30px;
+  }
+  .img1-text {
+    left: 30px;
+  }
+  .overlay-2 {
+    left: 30px;
+  }
+  .img2-overlay-text {
+    left: 30px;
+  }
+  .img2-text {
+    left: 30px;
+  }
+  .overlay-3 {
+    left: 30px;
+  }
+  .img3-overlay-text {
+    left: 30px;
+  }
+  .img3-text {
+    left: 30px;
+  }
+  .overlay-4 {
+    left: 30px;
+  }
+  .img4-overlay-text {
+    left: 30px;
+  }
+  .img4-text {
+    left: 30px;
+  }
+  .social-media img {
+    width: 160px;
+  }
+  .overlay-icon {
+    height: 325px;
+  }
+  .social-icons-1 {
+    left: 40px;
+  }
+}
+@media screen and (max-width: 320px) {
+  .overlay-1 {
+    left: 10px;
+  }
+  .img1-overlay-text {
+    left: 10px;
+  }
+  .img1-text {
+    left: 10px;
+  }
+  .overlay-2 {
+    left: 10px;
+  }
+  .img2-overlay-text {
+    left: 10px;
+  }
+  .img2-text {
+    left: 10px;
+  }
+  .overlay-3 {
+    left: 10px;
+  }
+  .img3-overlay-text {
+    left: 10px;
+  }
+  .img3-text {
+    left: 10px;
+  }
+  .overlay-4 {
+    left: 10px;
+  }
+  .img4-overlay-text {
+    left: 10px;
+  }
+  .img4-text {
+    left: 10px;
+  }
+  .social-media img {
+    width: 140px;
+  }
+  .icon i {
+    margin-left: 12px;
+    margin-top: 18px;
+  }
+  .fa-facebook-f {
+    margin-left: 14px !important;
+  }
+  .overlay-icon {
+    height: 275px;
+  }
+  .social-icons-1 {
+    left: 10px;
+  }
+}
